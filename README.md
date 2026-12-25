@@ -11,4 +11,7 @@
 - transparency
 - accountability
 - privacy
+## Tool I use:
+- Chatgpt
+- Gemini
 # THANK YOU!

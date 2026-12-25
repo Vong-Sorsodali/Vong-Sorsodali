@@ -1,6 +1,6 @@
 # HELLO!
 # I am Vong Sorsodali.
-# ICT student at CADT, PNHOM PENH, Cambodia
+# ICT student at CADT, PNHOM PENH, CAMBODIA
 # WELCOME TO DIGITAL LITERACY AND AI COURSE
 ## 1. Information Literacy Essential – Learn how to search for information, evaluate sources, and identify reliable evidence.
 ## 2. Research, Citation & Digital Ethics – Combine information from different sources, identify similarities and differences, and recognize information gaps.

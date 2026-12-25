@@ -6,7 +6,7 @@
 ## 2. Research, Citation & Digital Ethics – Combine information from different sources, identify similarities and differences, and recognize information gaps.
 ## 3. Understanding LLMs – Understand how AI language models work and why they can sometimes generate incorrect information or fake sources.
 ## 4. Prompt Engineering – Learn how to write clear and effective prompts to get accurate and useful AI responses.
-## 5. AI Ethics and AI Governance – Understand responsible AI use, including 
+## 5. AI Ethics and AI Governance – Understand responsible AI use, including;
 - fairness
 - transparency
 - accountability
